@@ -5,4 +5,4 @@ Ik heb eerst bedacht wat ik wil vertellen in mijn visitekaartje. Hieruit kwam de
 Ik heb de definitieve versie nog een keer groot uitgetekend zodat het voor mij wat overzichtelijker wordt.
 ![20220909_105418](https://user-images.githubusercontent.com/112861144/189313710-e8fffdf1-49a0-4174-8651-2ae3ffd9cb9c.jpg)
 
-(Bekijk nu de pagina [**_CSS voor beginners_**](https://github.com/Maaike0904/your-tribe-profile-card/wiki/CSS-voor-beginners))
+(Bekijk nu de pagina [:sparkles:**_CSS voor beginners_**:sparkles:](https://github.com/Maaike0904/your-tribe-profile-card/wiki/CSS-voor-beginners))
