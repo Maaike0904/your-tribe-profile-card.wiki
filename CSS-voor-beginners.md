@@ -4,3 +4,5 @@ In mijn definitieve schets heb ik een aantal CSS properties erbij geschreven (in
 Ik wil de woorden in een lijst zetten, en die lijst dan een achtergrondkleur geven. Hiervoor gebruik ik de property (ul) en daarin zet ik dan listed items (li). Daarnaast zet ik mijn naam in een Heading (H1). Dit is namelijk mijn titel, en moet er als tekst het meest uitspringen. Dit is dus de grootste tekst in mijn visitekaartje.
 
 Als selector gebruik ik over mijn listed-items de :hover, om de woorden een beetje te laten bewegen. De andere selector die ik gebruik is .class om mijn image een naam te geven in mijn CSS.
+
+Bekijk nu de pagina :sparkles:Visual interface design:sparkles:
