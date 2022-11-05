@@ -10,4 +10,4 @@ Ik ben dus schets 7 gaan uittekenen. Hierbij heb ik de visuele hiërarchie bepaa
 ![20220907_115620](https://user-images.githubusercontent.com/112861144/189320386-f7ecc523-d45c-4602-bcd8-bc2aefefea00.jpg)
 ![20220907_115633](https://user-images.githubusercontent.com/112861144/189320707-bccbba15-64cb-4f36-ae43-97117810009d.jpg)
 
-> Bekijk mijn resultaat :sparkles:hier:sparkles:
+> Bekijk mijn resultaat :sparkles:[hier](maaike.student.fdnd.nl/versie3):sparkles:
