@@ -1,5 +1,5 @@
 ## Bekijk hier mijn pagina's:
-* [Eerste schetsen](https://github.com/Maaike0904/the-client-case/wiki/Analyseren) ✏️   
-* [CSS voor beginners](https://github.com/Maaike0904/the-client-case/wiki/Ontwerpen) 🎨 
-* [Bouwen](https://github.com/Maaike0904/the-client-case/wiki/Bouwen) 🏗️ 
+* [Eerste schetsen](https://github.com/Maaike0904/your-tribe-profile-card/wiki/Eerste-schetsen) ✏️   
+* [CSS voor beginners](https://github.com/Maaike0904/your-tribe-profile-card/wiki/CSS-voor-beginners) 🎨 
+* [Visual interface design](https://github.com/Maaike0904/your-tribe-profile-card/wiki/Visual-interface-design) 💻  
 
